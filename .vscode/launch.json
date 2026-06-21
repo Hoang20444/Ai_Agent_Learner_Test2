@@ -14,7 +14,7 @@
                 "DB_USERNAME": "root",
                 "DB_PASSWORD": "123456",
                 "JWT_SECRET": "hango-super-secret-key-change-this-in-production-2026",
-                "GEMINI_API_KEY": "AQ.Ab8RN6JUGuHNOteFSIykAo980Sr9TzAgZn5pARuMg_-x1vKx0g", 
+                "GEMINI_API_KEY": "YOUR_API_KEY_HERE", 
                 "GEMINI_CHAT_MODEL": "gemini-3.1-flash-lite",
                 "GEMINI_EMBEDDING_MODEL": "gemini-embedding-1"
             }
@@ -28,7 +28,7 @@
                 "DB_USERNAME": "root",
                 "DB_PASSWORD": "123456",
                 "JWT_SECRET": "hango-super-secret-key-change-this-in-production-2026",
-                "GEMINI_API_KEY": "AQ.Ab8RN6JUGuHNOteFSIykAo980Sr9TzAgZn5pARuMg_-x1vKx0g", 
+                "GEMINI_API_KEY": "YOUR_API_KEY_HERE", 
                 "GEMINI_CHAT_MODEL": "gemini-3.1-flash-lite",
                 "GEMINI_EMBEDDING_MODEL": "gemini-embedding-1"
             }
