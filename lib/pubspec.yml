@@ -1,0 +1,32 @@
+name: hango_flutter
+description: HanGo - Nền tảng luyện thi THPT Quốc gia môn Tiếng Anh với AI Assistant cá nhân hóa.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # Gọi REST API tới Spring Boot backend
+  http: ^1.2.0
+
+  # State management đơn giản, dễ học, phù hợp quy mô app này
+  provider: ^6.1.1
+
+  # Lưu JWT token an toàn trên thiết bị (Keychain/Keystore)
+  flutter_secure_storage: ^9.0.0
+
+  # Định dạng ngày giờ hiển thị (lịch sử bài thi, conversation)
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
